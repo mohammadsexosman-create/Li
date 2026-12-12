@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lincoln Jeans - لينكولن جينز</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #070a10;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        .card-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+        }
+        .card-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .hotspot {
+            position: absolute;
+            display: block;
+            cursor: pointer;
+            border-radius: 15px;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+        .hotspot:hover,
+        .hotspot:focus-visible {
+            background-color: rgba(255, 215, 0, 0.15);
+            outline: none;
+        }
+        .hotspot:active {
+            transform: scale(0.98);
+            background-color: rgba(255, 215, 0, 0.22);
+        }
+
+        .btn-facebook {
+            top: 44.5%;
+            left: 15.5%;
+            width: 17.5%;
+            height: 16.5%;
+        }
+        .btn-whatsapp {
+            top: 44.5%;
+            left: 41.2%;
+            width: 17.5%;
+            height: 16.5%;
+        }
+        .btn-instagram {
+            top: 44.5%;
+            left: 67%;
+            width: 17.5%;
+            height: 16.5%;
+        }
+        .btn-location {
+            top: 65.5%;
+            left: 15.5%;
+            width: 69%;
+            height: 11.5%;
+            border-radius: 20px;
+        }
+        .btn-phone {
+            top: 85.5%;
+            left: 18.5%;
+            width: 63%;
+            height: 8%;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="card-container">
+        <img src="lincoln-jeans.jpg" alt="بطاقة لينكولن جينز التفاعلية">
+
+        <a href="https://www.facebook.com/profile.php?id=61597211108376&sfnsn=wa&mibextid=RUbZ1f"
+           target="_blank" rel="noopener noreferrer"
+           class="hotspot btn-facebook"
+           title="فيسبوك لينكولن جينز"
+           aria-label="فيسبوك لينكولن جينز"></a>
+
+        <a href="https://wa.me/963955272223"
+           target="_blank" rel="noopener noreferrer"
+           class="hotspot btn-whatsapp"
+           title="تواصل عبر واتساب"
+           aria-label="تواصل عبر واتساب"></a>
+
+        <a href="https://www.instagram.com/lincoln_jens_?avpt=bTVnNGtkanBzdjc3"
+           target="_blank" rel="noopener noreferrer"
+           class="hotspot btn-instagram"
+           title="إنستغرام لينكولن جينز"
+           aria-label="إنستغرام لينكولن جينز"></a>
+
+        <a href="https://maps.app.goo.gl/suQkU2kRuEr9cAq29"
+           target="_blank" rel="noopener noreferrer"
+           class="hotspot btn-location"
+           title="عرض الموقع على الخريطة"
+           aria-label="عرض الموقع على الخريطة"></a>
+
+        <a href="tel:+963955272223"
+           class="hotspot btn-phone"
+           title="اتصل بنا: +963 955 272 223"
+           aria-label="اتصل بنا: +963 955 272 223"></a>
+    </main>
+
+</body>
+</html>
